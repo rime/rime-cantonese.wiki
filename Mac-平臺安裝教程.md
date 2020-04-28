@@ -4,7 +4,7 @@
 
 ## 第二步
 
-安裝 plum 同 rime-cantonese。操作就係，打開你個 terminal，複製粘貼運行呢個命令：
+打開你個 terminal，複製粘貼運行呢個命令：
 
 ```sh
 curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-opencc-latest cantonese tanxpyox/rime-custom:add:schema=jyut6ping3
