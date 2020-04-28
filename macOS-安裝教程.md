@@ -3,7 +3,7 @@
 **第二步：** 安裝 plum，操作就係，打開你個 terminal，複製粘貼運行呢個命令：
 
 ```bash
-curl -fsSL https://git.io/rime-install | bash
+curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-opencc-latest cantonese tanxpyox/rime-custom:add:schema=jyut6ping3
 ```
 
 其中佢可能會彈出叫你安裝 git，要撳允許，冇 git 裝唔到 plum。
@@ -12,14 +12,7 @@ curl -fsSL https://git.io/rime-install | bash
 
 （或者 <kbd>Ctrl</kbd> + <kbd>Enter</kbd> 用 spotlight 打 terminal 撳出嚟都得）
 
-**第三步：** 運行下面兩個命令嚟安裝 rime-cantonese：
-
-```
-cd plum
-bash rime-install :preset emoji sgalal/rime-opencc-latest cantonese tanxpyox/rime-custom:add:schema=jyut6ping3
-```
-
-**第四步：** 撳多次呢兩粒掣，完成
+**第三步：** 撳多次呢兩粒掣，完成
 
 ![](https://i.imgur.com/6a9CS1R.jpg)
 
