@@ -1,8 +1,8 @@
 **第一步：** 去呢度安裝鼠須管輸入法 <https://rime.im/>
 
-**第二步：** 安裝 plum，操作就係，打開你個 terminal，複製粘貼運行呢個命令：
+**第二步：** 安裝 plum 同 rime-cantonese。操作就係，打開你個 terminal，複製粘貼運行呢個命令：
 
-```bash
+```sh
 curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-opencc-latest cantonese tanxpyox/rime-custom:add:schema=jyut6ping3
 ```
 
