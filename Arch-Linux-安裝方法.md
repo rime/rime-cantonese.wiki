@@ -4,7 +4,7 @@
 pacman -S fcitx-rime rime-cantonese
 ```
 
-喺 `~/.config/fcitx/rime/` 目錄入邊新建 `default.custom.yaml`：
+修改 `~/.config/fcitx/rime/default.custom.yaml`：
 
 ```yaml
 patch:
