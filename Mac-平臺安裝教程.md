@@ -23,3 +23,9 @@ curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-op
 ![](https://i.imgur.com/6a9CS1R.jpg)
 
 跟住撳個 <kbd>Ctrl</kbd> 再加 <kbd>`</kbd>，就可以睇到「粵語拼音」嘞。
+
+## 可選步驟：自定義外觀
+
+將[呢個文件](https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml)另存爲你嘅 Rime 用戶文件夾入邊，重新部署，就可以見到個外觀變化嘞。
+
+
