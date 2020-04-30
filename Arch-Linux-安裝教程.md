@@ -20,7 +20,7 @@ export XMODIFIERS=@im=fcitx
 pacman -S rime-cantonese
 ```
 
-修改 `~/.config/fcitx/rime/default.custom.yaml`。
+修改 `~/.config/fcitx/rime/default.custom.yaml`：
 
 ```yaml
 patch:
