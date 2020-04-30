@@ -1,0 +1,28 @@
+# 第一步：準備安裝環境
+* 打開你個 terminal，用以下嘅指令嚟安裝系統更新：
+```sh
+sudo apt updrade && sudo apt upgrade
+```
+# 第二步：安裝中州韻(ibus-rime)算法引擎
+* 複製粘貼運行呢個命令嚟安裝輸入法後臺程式：
+```sh
+sudo apt install git ibus-rime -y
+```
+# 第三步：安裝粵語輸入法同埋相關程式
+* 以呢一條指令嚟安裝語言模型、emoji、繁簡轉換器同埋粵語拼音輸入法
+```sh
+curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-opencc-latest cantonese custom:set:config=default,key=patch/any_key,value=any_value custom:add:schema=jyut6ping3
+```
+# 第四步：啓用ibus-rime
+0. [Ubuntu/popOS新用家無需理會] 開啓 `IME configuration`, 選取 `ibus` 爲預設輸入法引擎。
+1. 去系統設定， 開啓地區及語言介面。
+
+2. 撳`Input Sources`個`+`掣, 然後撳`...`(更多），跟住輸入`rime`搜尋。（如果見唔到可以重開再試過，Ubuntu會喺Others入面出現，popOS會喺中文入面搵到）
+
+![](https://imgur.com/download/Cmv3OxQ)
+
+3. 撳`add`新增輸入法。
+
+4. 用<kbd>super</kbd> + <kbd>space</kbd>切換至Rime，然後撳<kbd>ctrl</kbd> + <kbd>`</kbd> 揀【粵語拼音】。
+
+\~搞掂\~
