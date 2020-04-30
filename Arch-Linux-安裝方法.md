@@ -1,7 +1,7 @@
 ## 安裝 fcitx-rime
 
 ```sh
-sudo pacman -S fcitx-im fcitx-configtool fcitx-rime
+pacman -S fcitx-im fcitx-configtool fcitx-rime
 ```
 
 新增配置文件 `~/.xprofile`:
@@ -12,7 +12,7 @@ export QT_IM_MODULE=fcitx
 export XMODIFIERS=@im=fcitx
 ```
 
-重新登入。
+然後重新登入。
 
 ## 安裝 rime-cantonese
 
@@ -20,7 +20,7 @@ export XMODIFIERS=@im=fcitx
 pacman -S rime-cantonese
 ```
 
-修改 `~/.config/fcitx/rime/default.custom.yaml`:
+修改 `~/.config/fcitx/rime/default.custom.yaml`。
 
 ```yaml
 patch:
