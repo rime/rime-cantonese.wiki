@@ -1,5 +1,7 @@
 ## 1. 去app store下載iRime
 
+![](https://i.imgur.com/X1aalv6.jpg)
+
 ## 2. 打開wi-fi，並確保電腦同電話都連接緊一樣嘅wi-fi
 
 ## 3. 打開iRime，點擊「電腦快傳」
