@@ -1,4 +1,4 @@
-## 安裝 fcitx-rime
+## 安裝 [fcitx-rime](https://www.archlinux.org/packages/community/x86_64/fcitx-rime/)
 
 ```sh
 pacman -S fcitx-im fcitx-configtool fcitx-rime
@@ -14,7 +14,7 @@ export XMODIFIERS=@im=fcitx
 
 然後重新登入。
 
-## 安裝 rime-cantonese
+## 安裝 [rime-cantonese](https://www.archlinux.org/packages/community/x86_64/rime-cantonese/)
 
 ```sh
 pacman -S rime-cantonese
