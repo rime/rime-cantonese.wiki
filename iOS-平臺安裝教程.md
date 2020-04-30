@@ -16,11 +16,15 @@
 
 ![](https://i.imgur.com/kqIhBko.png)
 
+![](https://i.imgur.com/Qf8LYE5.png)
+
 ## 6. 搵`default.custom.yaml`文件並下載落嚟
+
+![](https://i.imgur.com/QHUzJ7i.png)
 
 ## 7. 用文本編輯器打開，加上以下呢一項，之後保存
 
-![](https://i.imgur.com/tedkMBn.png)
+![](https://i.imgur.com/5nMLPKM.png)
 
 ## 8. 將電腦上嘅default.custom.yaml刪除，再上載頭先啱啱改好嘅deafult.custom.yaml
 
