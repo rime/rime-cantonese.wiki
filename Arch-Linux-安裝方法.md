@@ -29,3 +29,5 @@ patch:
 ```
 
 然後重新部署。
+
+![rime-cantonese in fcitx-rime on Arch Linux](https://i.imgur.com/BWoZmmN.png)
