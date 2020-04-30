@@ -1,7 +1,7 @@
 # 第一步：準備安裝環境
 * 打開你個 terminal，用以下嘅指令嚟安裝系統更新：
 ```sh
-sudo apt-get update && sudo apt upgrade
+sudo apt-get update && sudo apt-get upgrade
 ```
 # 第二步：安裝中州韻(ibus-rime)算法引擎
 * 複製粘貼運行呢個命令嚟安裝輸入法後臺程式：
