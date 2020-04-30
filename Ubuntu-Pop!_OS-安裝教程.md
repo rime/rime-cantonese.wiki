@@ -17,7 +17,7 @@ curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-op
 0. [Ubuntu/popOS新用家無需理會] 開啓 `IME configuration`, 選取 `ibus` 爲預設輸入法引擎。
 1. 去系統設定， 開啓【Region & Language】介面。
 
-2. 撳`Input Sources`個`+`掣, 然後撳`...`(更多），跟住輸入`rime`搜尋。（如果見唔到可以重開再試過，Ubuntu用家會喺「Others」入面搵到，popOS用家嘅話會喺其中一個「Chinese」入面搵到）
+2. 撳`Input Sources`個`+`掣, 然後撳`...`(更多），跟住輸入`rime`搜尋Rime輸入法。（如果見唔到可以重開再試過，Ubuntu用家會喺「Others」入面搵到，popOS用家嘅話會喺其中一個「Chinese」入面搵到）
 
 ![](https://imgur.com/download/Cmv3OxQ)
 
