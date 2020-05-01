@@ -18,7 +18,7 @@
 
 ![](https://i.imgur.com/jkHeRmu.png)
 
-### 6\. 搵 `default.custom.yaml` 文件並下載落嚟。如果冇嘅話就，跳過呢個步驟，自己新建
+### 6\. 搵 `default.custom.yaml` 文件並下載落嚟。如果冇嘅話，就跳過呢個步驟，自己新建
 
 ![](https://i.imgur.com/TOtX5JJ.png)
 
