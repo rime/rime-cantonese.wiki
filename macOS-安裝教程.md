@@ -22,7 +22,7 @@ curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-op
 
 ![](https://i.imgur.com/6a9CS1R.jpg)
 
-跟住撳個 <kbd>Ctrl</kbd> 再加 <kbd>`</kbd>，就可以睇到「粵語拼音」嘞。
+跟住撳個 <kbd>Ctrl</kbd> 再加 <kbd>`</kbd>，就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。
 
 ## 可選步驟：自定義外觀
 
