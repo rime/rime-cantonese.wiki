@@ -1,1 +1,1 @@
-見 [#49](https://github.com/rime/rime-cantonese/issues/49)
+見 [#49](https://github.com/rime/rime-cantonese/issues/49#issuecomment-621340295)
