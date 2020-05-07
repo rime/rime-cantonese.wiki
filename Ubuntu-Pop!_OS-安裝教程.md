@@ -1,3 +1,4 @@
+**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請使用[東風破](https://github.com/rime/plum)口令 `bash rime-install cantonese`**
 # 第一步：準備安裝環境
 * 打開你個 terminal，用以下嘅指令嚟安裝系統更新：
 ```sh
