@@ -1,4 +1,4 @@
-# 安裝教程
+## 安裝教程
 
 - [Windows](https://github.com/rime/rime-cantonese/wiki/Windows-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%AD%A5%E9%A9%9F)
 - [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
