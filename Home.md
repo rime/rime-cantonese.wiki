@@ -8,6 +8,6 @@
 
 ## 碼表製作
 
-- [字形收錄原則](https://github.com/rime/rime-cantonese/wiki/%E6%9C%AC%E6%96%B9%E6%A1%88%E5%AD%97%E5%BD%A2%E6%94%B6%E9%8C%84%E5%8E%9F%E5%89%87)
+- [用字收錄原則](https://github.com/rime/rime-cantonese/wiki/%E6%9C%AC%E6%96%B9%E6%A1%88%E7%94%A8%E5%AD%97%E6%94%B6%E9%8C%84%E5%8E%9F%E5%89%87)
 - [碼表製作流程](https://github.com/rime/rime-cantonese/wiki/%E6%9C%AC%E6%96%B9%E6%A1%88%E7%A2%BC%E8%A1%A8%E8%A3%BD%E4%BD%9C%E6%B5%81%E7%A8%8B)
 - [數據來源](https://github.com/rime/rime-cantonese/wiki/%E6%95%B8%E6%93%9A%E4%BE%86%E6%BA%90)
