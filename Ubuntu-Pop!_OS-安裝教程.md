@@ -27,3 +27,9 @@ curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-op
 4. 用<kbd>super</kbd> + <kbd>space</kbd>切換至Rime，然後撳<kbd>ctrl</kbd> + <kbd>`</kbd> 揀【粵語拼音】。
 
 \~搞掂\~
+
+## 更新碼表步驟
+運行以下代碼即可更新輸入法檔案和詞庫資料：
+```sh
+bash plum/rime-install cantonese
+```
