@@ -1,7 +1,9 @@
+# 安裝方法
+
 ## 安裝 [fcitx-rime](https://www.archlinux.org/packages/community/x86_64/fcitx-rime/)
 
 ```sh
-pacman -S fcitx-im fcitx-configtool fcitx-rime
+sudo pacman -S fcitx-im fcitx-configtool fcitx-rime
 ```
 
 新增配置文件 `~/.xprofile`:
@@ -17,7 +19,7 @@ export XMODIFIERS=@im=fcitx
 ## 安裝 [rime-cantonese](https://www.archlinux.org/packages/community/x86_64/rime-cantonese/)
 
 ```sh
-pacman -S rime-cantonese
+sudo pacman -S rime-cantonese
 ```
 
 修改 `~/.config/fcitx/rime/default.custom.yaml`：
@@ -31,3 +33,9 @@ patch:
 然後重新部署。
 
 ![rime-cantonese in fcitx-rime on Arch Linux](https://i.imgur.com/BWoZmmN.png)
+
+# 更新方法
+
+```sh
+sudo pacman -Syu
+```
