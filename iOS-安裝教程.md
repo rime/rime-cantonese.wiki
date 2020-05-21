@@ -26,7 +26,7 @@
 
 ![](https://i.imgur.com/5nMLPKM.png)
 
-如果自己新建個文件，只需要打開 notepad 並打上以下嘅代碼。然後保存，再將個文件命名為 `default.custom.yaml`。
+如果自己新建個文件，只需要打開 notepad 並直接複製粘貼下面嘅代碼。然後保存，再將個文件命名為 `default.custom.yaml`。
 
 ```yaml
 patch: 
