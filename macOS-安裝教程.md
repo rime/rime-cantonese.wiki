@@ -7,7 +7,7 @@
 打開你個 terminal，複製粘貼運行呢個命令：
 
 ```sh
-curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-opencc-latest cantonese custom:set:config=default,key=patch/any_key,value=any_value custom:add:schema=jyut6ping3
+curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-opencc-latest cantonese custom:set:config=default,key=patch/installed_from,value=rime-cantonese custom:add:schema=jyut6ping3
 ```
 
 其中佢可能會彈出叫你安裝 git，要撳允許，冇 git 裝唔到 plum。
