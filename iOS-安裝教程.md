@@ -22,11 +22,11 @@
 
 ![](https://i.imgur.com/TOtX5JJ.png)
 
-### 7\. 用 notepad 打開（先打開 notepad，再將 `default.custom.yaml` 拉入去 notepad）。加上以下呢一項，之後 save 起嚟
+### 7\. 用 notepad 打開（先打開 notepad，再將 `default.custom.yaml` 拉入去 notepad）。加上以下呢一項，之後保存
 
 ![](https://i.imgur.com/5nMLPKM.png)
 
-如果自己新建個文件，只需要打開 notepad 並打上以下嘅代碼。然後 save 起嚟，將個文件命名為 `default.custom.yaml`。
+如果自己新建個文件，只需要打開 notepad 並打上以下嘅代碼。然後保存，再將個文件命名為 `default.custom.yaml`。
 
 ```yaml
 patch: 
