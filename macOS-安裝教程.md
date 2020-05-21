@@ -1,3 +1,4 @@
+**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請使用[東風破](https://github.com/rime/plum)口令 `bash plum/rime-install cantonese`**
 ## 第一步
 
 去呢度安裝鼠須管輸入法 <https://rime.im/>。
