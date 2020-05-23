@@ -1,6 +1,6 @@
 ## 安裝教程
 
-- [Windows](https://github.com/rime/rime-cantonese/wiki/Windows-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%AD%A5%E9%A9%9F)
+- [Windows](https://github.com/rime/rime-cantonese/wiki/Windows-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [Arch Linux](https://github.com/rime/rime-cantonese/wiki/Arch-Linux-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [Ubuntu Pop!_OS](https://github.com/rime/rime-cantonese/wiki/Ubuntu-Pop!_OS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
