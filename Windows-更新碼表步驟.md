@@ -1,4 +1,4 @@
-**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請跳去第二步
+**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請跳去第二步**
 
 ## 第一步：安裝小狼毫前臺程式
 
@@ -29,15 +29,11 @@
 
 ![](https://i.imgur.com/5NmGbG3.png)
 
-* 去番選單度，撳重新部署，等個程式處理詞庫資料
+* 去番選單度撳【重新部署】，等個程式處理詞庫資料
 
+![](https://i.imgur.com/zkPydbL.png)
 
-
-* 跟住撳個 <kbd>Ctrl</kbd> 再加 <kbd>`</kbd>（注意係數字 1 左邊嗰粒掣，唔係單引號！），就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。
-
-## 可選步驟：自定義外觀
-
-將[呢個文件](https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml)另存爲你嘅 Rime 用戶文件夾入邊，重新部署，就可以見到個外觀變化嘞。
+* 跟住撳個 <kbd>Ctrl</kbd> 再加 <kbd>`</kbd>（注意係數字 1 左邊嗰粒掣，唔係單引號！），就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。 
 
 ## 更新碼表步驟
 見 [#49](https://github.com/rime/rime-cantonese/issues/49#issuecomment-621340295)
