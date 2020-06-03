@@ -48,4 +48,6 @@ Install the Rime Weasel frontend software from <https://rime.im/>.
 
 
 ## 更新碼表步驟 Installing updates
-Repeat step 2.
+重複[第二步](https://github.com/rime/rime-cantonese/wiki/Windows-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B/_edit#%E7%AC%AC%E4%BA%8C%E6%AD%A5%E4%B8%8B%E8%BC%89%E7%B2%B5%E6%8B%BC%E6%96%B9%E6%A1%88-step-2-install-the-cantonese-schema)
+
+Repeat [step 2](https://github.com/rime/rime-cantonese/wiki/Windows-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B/_edit#%E7%AC%AC%E4%BA%8C%E6%AD%A5%E4%B8%8B%E8%BC%89%E7%B2%B5%E6%8B%BC%E6%96%B9%E6%A1%88-step-2-install-the-cantonese-schema).
