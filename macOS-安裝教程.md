@@ -1,11 +1,18 @@
 **註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請使用[東風破](https://github.com/rime/plum)口令 `bash plum/rime-install cantonese`**
+
+**Note: This tutorial only applies to a fresh install. If you have already installed Rime, please use the [`plum`](https://github.com/rime/plum) command: `bash rime-install cantonese`**
+
 ## 第一步
 
 去呢度安裝鼠須管輸入法 <https://rime.im/>。
 
+Download the Rime Squirrel frontend software from <https://rime.im/>.
+
 ## 第二步
 
 打開你個 terminal，複製粘貼運行呢個命令：
+
+Call the terminal, and use the following command to install the requisite IME libraries.
 
 ```sh
 curl -fsSL https://git.io/rime-install | bash -s -- cantonese emoji sgalal/rime-opencc-latest custom:set:config=default,key=installed_from,value=rime-cantonese custom:add:schema=jyut6ping3 lotem/rime-octagram-data lotem/rime-octagram-data@hant lotem/rime-octagram-data:customize:schema=jyut6ping3,model=hant
@@ -13,24 +20,39 @@ curl -fsSL https://git.io/rime-install | bash -s -- cantonese emoji sgalal/rime-
 
 其中佢可能會彈出叫你安裝 git，要撳允許，冇 git 裝唔到 plum。
 
+A prompt may appear if you have not installed git. Git is required for the code to function properly.
+
 註：[點樣打開 Terminal？](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
+
+Note: [How to I open the terminal](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
+
 
 （或者 <kbd>Ctrl</kbd> + <kbd>Enter</kbd> 用 spotlight 打 terminal 撳出嚟都得）
 
+(Alternatively, you can use spotlight search to start the terminal)
 ## 第三步
 
 撳多次呢兩粒掣，完成
+
+Click these two buttons to complete the setup.
 
 ![](https://i.imgur.com/6a9CS1R.jpg)
 
 跟住撳個 <kbd>Ctrl</kbd> 再加 <kbd>`</kbd>（注意係數字 1 左邊嗰粒掣，唔係單引號！），就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。
 
-## 可選步驟：自定義外觀
+Then, click <kbd>Ctrl</kbd> + <kbd>`</kbd> ('grave', the key on the top left cornor) and select「粵語拼音」 (i.e. Cantonese). (You may need to navigate to the next page using <kbd>=</kbd>.
+
+## 可選步驟：自定義外觀 Optional: Customise the appearance
 
 將[呢個文件](https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml)另存爲你嘅 Rime 用戶文件夾入邊，重新部署，就可以見到個外觀變化嘞。
 
-## 更新碼表步驟
+Put [this file]((https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml) into your Rime UserData folder, and then redeploy. 
+
+## 更新碼表步驟 Update instructions
 運行以下代碼即可更新輸入法檔案和詞庫資料：
+
+Use the following snippet to install the latest dictionary data and input schema.
+
 ```sh
 cd plum
 bash rime-install cantonese
