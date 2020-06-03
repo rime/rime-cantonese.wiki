@@ -2,13 +2,13 @@
 
 **Note: This tutorial only applies to a fresh install. If you have already installed Rime, please use the [`plum`](https://github.com/rime/plum) command: `bash rime-install cantonese`**
 
-## 第一步
+## 第一步 Step 1
 
 去呢度安裝鼠須管輸入法 <https://rime.im/>。
 
 Download the Rime Squirrel frontend software from <https://rime.im/>.
 
-## 第二步
+## 第二步 Step 2
 
 打開你個 terminal，複製粘貼運行呢個命令：
 
@@ -30,7 +30,7 @@ Note: [How to I open the terminal](https://support.apple.com/guide/terminal/open
 （或者 <kbd>Ctrl</kbd> + <kbd>Enter</kbd> 用 spotlight 打 terminal 撳出嚟都得）
 
 (Alternatively, you can use spotlight search to start the terminal)
-## 第三步
+## 第三步 Step 3
 
 撳多次呢兩粒掣，完成
 
@@ -46,7 +46,7 @@ Then, click <kbd>Ctrl</kbd> + <kbd>`</kbd> ('grave', the key on the top left cor
 
 將[呢個文件](https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml)另存爲你嘅 Rime 用戶文件夾入邊，重新部署，就可以見到個外觀變化嘞。
 
-Put [this file]((https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml) into your Rime UserData folder, and then redeploy. 
+Put [this file](https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml) into your Rime UserData folder, and then redeploy. 
 
 ## 更新碼表步驟 Update instructions
 運行以下代碼即可更新輸入法檔案和詞庫資料：
