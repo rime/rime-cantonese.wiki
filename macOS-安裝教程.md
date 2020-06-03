@@ -8,7 +8,7 @@
 打開你個 terminal，複製粘貼運行呢個命令：
 
 ```sh
-curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-opencc-latest cantonese custom:set:config=default,key=patch/installed_from,value=rime-cantonese custom:add:schema=jyut6ping3
+curl -fsSL https://git.io/rime-install | bash -s -- cantonese emoji sgalal/rime-opencc-latest custom:set:config=default,key=installed_from,value=rime-cantonese custom:add:schema=jyut6ping3 lotem/rime-octagram-data lotem/rime-octagram-data@hant lotem/rime-octagram-data:customize:schema=jyut6ping3,model=hant
 ```
 
 其中佢可能會彈出叫你安裝 git，要撳允許，冇 git 裝唔到 plum。
@@ -32,6 +32,7 @@ curl -fsSL https://git.io/rime-install | bash -s -- :preset emoji sgalal/rime-op
 ## 更新碼表步驟
 運行以下代碼即可更新輸入法檔案和詞庫資料：
 ```sh
-bash plum/rime-install cantonese
+cd plum
+bash rime-install cantonese
 ```
 
