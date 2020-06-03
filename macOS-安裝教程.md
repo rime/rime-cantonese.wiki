@@ -40,7 +40,7 @@ Click these two buttons to complete the setup.
 
 跟住撳個 <kbd>Ctrl</kbd> 再加 <kbd>`</kbd>（注意係數字 1 左邊嗰粒掣，唔係單引號！），就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。
 
-Then, click <kbd>Ctrl</kbd> + <kbd>`</kbd> ('grave', the key on the top left cornor) and select「粵語拼音」 (i.e. Cantonese). (You may need to navigate to the next page using <kbd>=</kbd>.
+Then, click <kbd>Ctrl</kbd> + <kbd>`</kbd> ('grave', the key on the top left corner) and select「粵語拼音」 (i.e. Cantonese). (You may need to navigate to the next page with <kbd>=</kbd>).
 
 ## 可選步驟：自定義外觀 Optional: Customise the appearance
 
