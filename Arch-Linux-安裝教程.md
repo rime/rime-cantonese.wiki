@@ -2,7 +2,7 @@
 
 ## 安裝輸入法程式
 
-詳見 [Fcitx5 (简体中文)](https://wiki.archlinux.org/index.php/Fcitx5_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
+詳見 [Fcitx5 - ArchWiki](https://wiki.archlinux.org/index.php/Fcitx5)
 
 ```sh
 sudo pacman -S fcitx5 fcitx5-qt fcitx5-gtk fcitx5-rime kcm-fcitx5
@@ -17,6 +17,8 @@ XMODIFIERS    DEFAULT=@im=fcitx
 ```
 
 然後重新登入。
+
+（你可能需要手動啓動 fcitx5 程式）
 
 ## 安裝 [rime-cantonese](https://www.archlinux.org/packages/community/x86_64/rime-cantonese/) 方案
 
