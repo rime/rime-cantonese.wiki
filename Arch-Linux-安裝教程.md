@@ -1,28 +1,30 @@
 # 安裝方法
 
-## 安裝 [fcitx-rime](https://www.archlinux.org/packages/community/x86_64/fcitx-rime/)
+## 安裝輸入法程式
+
+詳見 [Fcitx5 (简体中文)](https://wiki.archlinux.org/index.php/Fcitx5_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
 
 ```sh
-sudo pacman -S fcitx-im fcitx-configtool fcitx-rime
+sudo pacman -S fcitx5 fcitx5-qt fcitx5-gtk fcitx5-rime kcm-fcitx5
 ```
 
-新增配置文件 `~/.xprofile`:
+新建配置文件 `~/.pam_environment`:
 
 ```sh
-export GTK_IM_MODULE=fcitx
-export QT_IM_MODULE=fcitx
-export XMODIFIERS=@im=fcitx
+GTK_IM_MODULE DEFAULT=fcitx
+QT_IM_MODULE  DEFAULT=fcitx
+XMODIFIERS    DEFAULT=@im=fcitx
 ```
 
 然後重新登入。
 
-## 安裝 [rime-cantonese](https://www.archlinux.org/packages/community/x86_64/rime-cantonese/)
+## 安裝 [rime-cantonese](https://www.archlinux.org/packages/community/x86_64/rime-cantonese/) 方案
 
 ```sh
 sudo pacman -S rime-cantonese
 ```
 
-修改 `~/.config/fcitx/rime/default.custom.yaml`：
+新建 `~/.local/share/fcitx5/rime/default.custom.yaml`：
 
 ```yaml
 patch:
