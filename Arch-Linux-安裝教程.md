@@ -36,7 +36,7 @@ patch:
 
 然後重新部署。
 
-![rime-cantonese in fcitx-rime on Arch Linux](https://i.imgur.com/BWoZmmN.png)
+![rime-cantonese with fcitx5-rime](https://i.imgur.com/GuJLkHf.png)
 
 # 更新方法
 
