@@ -8,7 +8,7 @@
 sudo pacman -S fcitx5 fcitx5-qt fcitx5-gtk fcitx5-rime kcm-fcitx5
 ```
 
-新建配置文件 `~/.pam_environment`:
+新建 `~/.pam_environment`:
 
 ```sh
 INPUT_METHOD  DEFAULT=fcitx5
@@ -36,6 +36,10 @@ patch:
 ```
 
 然後重新部署。
+
+## 安裝主題
+
+可以使用 [hosxy/Fcitx5-Material-Color](https://github.com/hosxy/Fcitx5-Material-Color) 等主題。
 
 ![rime-cantonese with fcitx5-rime](https://i.imgur.com/GuJLkHf.png)
 
