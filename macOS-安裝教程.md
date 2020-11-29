@@ -24,7 +24,7 @@ A prompt may appear if you have not installed git. Git is required for the code 
 
 註：[點樣打開 Terminal？](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
 
-Note: [How to I open the terminal](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
+Note: [How to open the terminal](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac)
 
 
 （或者 <kbd>Ctrl</kbd> + <kbd>Enter</kbd> 用 spotlight 打 terminal 撳出嚟都得）
