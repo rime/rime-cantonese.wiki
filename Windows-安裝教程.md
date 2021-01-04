@@ -28,12 +28,12 @@ Install the Rime Weasel frontend software from <https://rime.im/>.
 
 ## 第三步：選取輸入法 Step 3: Enable the Cantonese input method
 
-* 閂咗cmd個版面，去番「輸入法設定」個版面，勾選「粵語拼音」，然後撳【中】
+* 閂咗 cmd 佢，去返「輸入法設定」個版面，勾選「粵語拼音」，然後撳【中】
 * Close the console panel，go to the「輸入法設定」panel，and check「粵語拼音」. Click【中】to apply the changes.
 
 ![](https://i.imgur.com/iJbdZO4.png)
 
-* 跟住揀啱自己中意嘅theme，再撳【中】嚟完成設定
+* 跟住揀自己中意嘅皮膚，再撳【中】嚟完成設定
 * Select your favourite theme, and then click【中】to complete the setup
 
 ![](https://i.imgur.com/5NmGbG3.png)
