@@ -44,7 +44,7 @@ Install the Rime Weasel frontend software from <https://rime.im/>.
 ![](https://i.imgur.com/zkPydbL.png)
 
 * 跟住撳 <kbd>F4</kbd> （或者 <kbd>Ctrl</kbd> 加 <kbd>`</kbd>，注意係數字 1 左邊嗰粒掣，唔係單引號！），就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。 
-* Then, click <kbd>F4</kbd> ( or <kbd>Ctrl</kbd> + <kbd>`</kbd>, the key on the top left corner) and select「粵語拼音」 (i.e. Cantonese). (You may need to navigate to the next page with <kbd>=</kbd>).
+* Then, press <kbd>F4</kbd> ( or <kbd>Ctrl</kbd> + <kbd>`</kbd>, the key on the top left corner) and select「粵語拼音」 (i.e. Cantonese). (You may need to navigate to the next page with <kbd>=</kbd>).
 
 
 ## 更新碼表步驟 Installing updates
