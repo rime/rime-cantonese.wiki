@@ -31,7 +31,7 @@ Install the Rime Weasel frontend software from <https://rime.im/>.
 * 閂咗 cmd 佢，去返「輸入法設定」個版面，勾選「粵語拼音」，然後撳【中】
 * Close the console panel，go to the「輸入法設定」panel，and check「粵語拼音」. Click【中】to apply the changes.
 
-![](https://i.imgur.com/iJbdZO4.png)
+![](https://i.imgur.com/yZK5hC9.jpg)
 
 * 跟住揀自己中意嘅皮膚，再撳【中】嚟完成設定
 * Select your favourite theme, and then click【中】to complete the setup
