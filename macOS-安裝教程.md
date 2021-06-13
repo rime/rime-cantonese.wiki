@@ -1,6 +1,6 @@
-**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請使用[東風破](https://github.com/rime/plum)口令 `bash plum/rime-install cantonese`**
+**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請在終端機執行[東風破](https://github.com/rime/plum)口令 `bash plum/rime-install cantonese`**
 
-**Note: This tutorial only applies to a fresh install. If you have already installed Rime, please use the [`plum`](https://github.com/rime/plum) command: `bash rime-install cantonese`**
+**Note: This tutorial only applies to a fresh install. If you have already installed Rime, please run the [`plum`](https://github.com/rime/plum) command in the Terminal: `bash plum/rime-install cantonese`**
 
 ## 第一步 Step 1
 
