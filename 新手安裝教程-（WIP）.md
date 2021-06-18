@@ -6,16 +6,18 @@
 如果遇到任何安裝問題，可以換另外一種裝法試下，亦都可以去 [Telegram 用户組](https://t.me/rime_cantonese)尋求協助。
 
 ## Windows
-👨‍💻 下載[`windows-sfx-2021.05.16-installer.exe`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/windows-sfx-2021.05.16-installer.exe)，然後雙擊開啓。
+👨‍💻 下載並執行 [`windows-sfx-2021.05.16-installer.exe`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/windows-sfx-2021.05.16-installer.exe)。
 
 安裝完之後撳 <kbd>Ctrl </kbd> + <kbd>`</kbd>（注意係數字 1 左邊嗰粒掣，唔係單引號！），就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。
 
-如果唔得，下載 [`windows-2021.05.16-installer.zip`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/windows-2021.05.16-installer.zip)，解壓縮，然後運行入面嘅 `windows-install.bat`。
+如果唔得，下載 [`windows-2021.05.16-installer.zip`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/windows-2021.05.16-installer.zip)，解壓縮，然後執行入面嘅 `windows-install.bat`。
 
 ## macOS
-👨‍💻 下載 [`mac-2021.05.16-installer.pkg`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/mac-2021.05.16-installer.pkg)，然後安裝。呢個 package 會自動安裝鼠鬚管同埋「粵語拼音」輸入法。你可能會被 macOS 話個檔案係來自未識別開發者，咁你就要去返左上角撳蘋果圖示、「系統偏好設定」、「保安與私隱」再喺 mac-2021.05.16-installer.pkg 隔離度撳「強制開啓」，然後撳「開啓」。
+👨‍💻 下載並執行 [`mac-2021.05.16-installer.pkg`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/mac-2021.05.16-installer.pkg)。呢個 package 會自動安裝鼠鬚管同埋「粵語拼音」輸入法。
 
-如果你識得用 terminal，你亦都可以揀唔裝 `.pkg`，下載 `mac*.zip`，解壓縮，然後打開運行入面嘅 `mac-install.sh`。
+你可能會被 macOS 話個檔案係來自未識別開發者，咁你就要去返左上角撳蘋果圖示、「系統偏好設定」、「保安與私隱」再喺 mac-2021.05.16-installer.pkg 隔離度撳「強制開啓」，然後撳「開啓」。
+
+如果你識得用 Terminal，你亦都可以揀唔裝 `.pkg`，下載 `mac*.zip`，解壓縮，然後執行入面嘅 `mac-install.sh`。
 
 安裝完之後撳重新部署，然後 <kbd>Control</kbd> 再加 <kbd>`</kbd>（注意係數字 1 左邊嗰粒掣，唔係單引號！），就可以睇到「粵語拼音」嘞（你可能要撳=翻頁先睇到）。
 
