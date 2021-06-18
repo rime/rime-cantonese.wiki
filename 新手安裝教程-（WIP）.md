@@ -13,7 +13,7 @@
 如果唔得，下載 [`windows-2021.05.16-installer.zip`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/windows-2021.05.16-installer.zip)，解壓縮，然後運行入面嘅 `windows-install.bat`。
 
 ## macOS
-👨‍💻 下載 [`mac-2021.05.16-installer.pkg`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/mac-2021.05.16-installer.pkg)，然後安裝。呢個 package 會自動安裝鼠鬚管同埋「粵語拼音」輸入法。你可能會被 macOS 話個檔案嘅數位簽署未能確認，咁你就要去返「系統設定」撳「安全」再喺xxx隔離度撳開啓。
+👨‍💻 下載 [`mac-2021.05.16-installer.pkg`](https://github.com/rime/rime-cantonese/releases/download/2021.05.16/mac-2021.05.16-installer.pkg)，然後安裝。呢個 package 會自動安裝鼠鬚管同埋「粵語拼音」輸入法。你可能會被 macOS 話個檔案係來自未識別開發者，咁你就要去返左上角撳蘋果圖示、「系統偏好設定」、「保安與私隱」再喺 mac-2021.05.16-installer.pkg 隔離度撳「強制開啓」，然後撳「開啓」。
 
 如果你識得用 terminal，你亦都可以揀唔裝 `.pkg`，下載 `mac*.zip`，解壓縮，然後打開運行入面嘅 `mac-install.sh`。
 
