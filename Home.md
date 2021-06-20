@@ -1,5 +1,5 @@
 ## 安裝教程
-- 安裝教程
+- [新手安裝教程](https://github.com/rime/rime-cantonese/wiki/新手安裝教程/)
 
 ## 進階安裝教程
 - Windows
