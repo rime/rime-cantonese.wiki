@@ -1,11 +1,6 @@
 ## 安裝教程
 
-- [Windows](https://github.com/rime/rime-cantonese/wiki/Windows-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
-  - [進階版](https://github.com/rime/rime-cantonese/wiki/Windows-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
-- [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
-- [Arch Linux](https://github.com/rime/rime-cantonese/wiki/Arch-Linux-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
-- [Ubuntu Pop!_OS](https://github.com/rime/rime-cantonese/wiki/Ubuntu-Pop!_OS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
-- [iOS](https://github.com/rime/rime-cantonese/wiki/iOS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
+- [新手安裝教程](https://github.com/rime/rime-cantonese/wiki/安裝教程)
 
 ## 碼表製作
 
