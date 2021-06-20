@@ -1,6 +1,6 @@
-**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，請參見(macOS 更新碼表教程)[https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B]**
+**註：本教程只適用於全新安裝RIME嘅用家。如果你之前有用開RIME嘅話，[請按此](https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B)。**
 
-**Note: This tutorial only applies to a fresh install. If you have already installed Rime, please click (here)[https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B]`**
+**Note: This tutorial only applies to a fresh install. If you have already installed Rime, please click [here](https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B).**
 
 ## 第一步 Step 1
 
@@ -49,12 +49,6 @@ Then, click <kbd>Ctrl</kbd> + <kbd>`</kbd> ('grave', the key on the top left cor
 Put [this file](https://gist.githubusercontent.com/laubonghaudoi/40f4ad4036a321a21fb2f32229892f55/raw/958e050a57cc3da7abe0ba16510d61e95ad2b9ee/squirrel.custom.yaml) into your Rime UserData folder, and then redeploy. 
 
 ## 更新碼表步驟 Update instructions
-運行以下代碼即可更新輸入法檔案和詞庫資料：
-
-Use the following snippet to install the latest dictionary data and input schema.
-
-```sh
-cd plum
-bash rime-install cantonese
-```
+[請按此](https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B)。  
+[Please click here](https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B).
 
