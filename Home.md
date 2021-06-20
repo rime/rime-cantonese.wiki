@@ -1,7 +1,7 @@
 ## 安裝教程
 - [新手安裝教程](https://github.com/rime/rime-cantonese/wiki/新手安裝教程/)
 
-## 更新教程
+## 更新碼表教程
 - [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B)
 
 ## 進階安裝教程
