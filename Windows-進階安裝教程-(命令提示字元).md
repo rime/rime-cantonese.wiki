@@ -28,7 +28,7 @@ SETX /M PATH "%PATH%;%ProgramFiles%\Git\cmd;%ProgramFiles%\Git\mingw64\bin;%Prog
 ![](https://i.imgur.com/3AyG4qO.png)
 5. 如果冇回傳錯誤，咁恭喜你，你已經成功安裝咗小狼毫。跟住可以喺 console 版面入面輸入以下指令嚟安裝廣東話輸入法同埋相關嘅檔案：(包括Emoji 資料，語法模型，新版嘅繁簡轉換器）
 ```sh
-cantonese emoji sgalal/rime-opencc-32bit-latest lotem/rime-octagram-data lotem/rime-octagram-data@hant lotem/rime-octagram-data:customize:schema=jyut6ping3,model=hant
+cantonese emoji lotem/rime-octagram-data lotem/rime-octagram-data@hant lotem/rime-octagram-data:customize:schema=jyut6ping3,model=hant
 ```
 6. 閂咗個 cmd 版面，然後喺【方案選單設定】度勾選「粵語拼音」，撳「中」
 7. 揀啱自己中意嘅主題，再咁「中」
