@@ -18,7 +18,7 @@ sudo apt-get install git ibus-rime -y
 * 以呢一條指令嚟安裝語言模型、emoji、繁簡轉換器同埋粵語拼音輸入法
 * Use the following one-liner to install the Cantonese input method and its dependencies (Emoji packages, Traditional Chinese coverter, langauge model etc.)
 ```sh
-curl -fsSL https://git.io/rime-install | bash -s -- cantonese emoji sgalal/rime-opencc-latest custom:set:config=default,key=installed_from,value=rime-cantonese custom:add:schema=jyut6ping3 lotem/rime-octagram-data lotem/rime-octagram-data@hant lotem/rime-octagram-data:customize:schema=jyut6ping3,model=hant
+curl -fsSL https://git.io/rime-install | bash -s -- cantonese emoji CanCLID/rime-loengfan custom:set:config=default,key=installed_from,value=rime-cantonese custom:clear_schema_list custom:add:schema=jyut6ping3 custom:add:schema=cangjie5 custom:add:schema=stroke custom:add:schema=luna_pinyin lotem/rime-octagram-data lotem/rime-octagram-data@hant lotem/rime-octagram-data:customize:schema=jyut6ping3,model=hant
 ```
 # 第四步：啓用ibus-rime Enable Rime
 0. [Ubuntu/popOS新用家無需理會] 開啓 `IME configuration`, 選取 `ibus` 爲預設輸入法引擎。
