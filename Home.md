@@ -1,17 +1,19 @@
-## 安裝教程
-- [新手安裝教程](https://github.com/rime/rime-cantonese/wiki/新手安裝教程/)
+## 安裝教程 (Installation instructions)
+### 新手安裝教程 (For beginners)
+- [所有平台 (All platforms; English translation in progress)](https://github.com/rime/rime-cantonese/wiki/新手安裝教程/)
 
-## 更新碼表教程
-- [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B)
-
-## 進階安裝教程
+### 進階安裝教程 (For geeks)
 - Windows
-  - [視覺界面](https://github.com/rime/rime-cantonese/wiki/Windows-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B-(%E8%A6%96%E8%A6%BA%E7%95%8C%E9%9D%A2))
-  - [命令提示字元](https://github.com/rime/rime-cantonese/wiki/Windows-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B-(%E5%91%BD%E4%BB%A4%E6%8F%90%E7%A4%BA%E5%AD%97%E5%85%83))
+  - [小狼毫視覺界面 (Weasel GUI)](https://github.com/rime/rime-cantonese/wiki/Windows-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B-(%E8%A6%96%E8%A6%BA%E7%95%8C%E9%9D%A2))
+  - [命令提示字元 (Command line)](https://github.com/rime/rime-cantonese/wiki/Windows-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B-(%E5%91%BD%E4%BB%A4%E6%8F%90%E7%A4%BA%E5%AD%97%E5%85%83))
 - [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [Arch Linux](https://github.com/rime/rime-cantonese/wiki/Arch-Linux-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [Ubuntu Pop!_OS](https://github.com/rime/rime-cantonese/wiki/Ubuntu-Pop!_OS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [iOS](https://github.com/rime/rime-cantonese/wiki/iOS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
+
+## 更新碼表教程 (Installing updates)
+- [Windows (See steps 2 and 3)](https://github.com/rime/rime-cantonese/wiki/Windows-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B-(%E8%A6%96%E8%A6%BA%E7%95%8C%E9%9D%A2))
+- [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E6%9B%B4%E6%96%B0%E7%A2%BC%E8%A1%A8%E6%95%99%E7%A8%8B)
 
 ## 碼表製作
 
