@@ -1,6 +1,6 @@
 # 安裝方法
 
-## 安裝輸入法程式
+## 安裝 fcitx5 輸入法程式
 
 ```sh
 pkg install fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt zh-fcitx5-rime
@@ -48,3 +48,21 @@ git -C ~/.rime-cantonese pull
 ```
 
 然後重新部署。
+
+# 卸載方法
+
+## 卸載 rime-cantonese 方案
+
+```sh
+rm -rf ~/.rime-cantonese
+find -L ~/.local/share/fcitx5/rime -maxdepth 1 -type l -exec rm -- {} +
+find -L ~/.local/share/fcitx5/rime/opencc -maxdepth 1 -type l -exec rm -- {} +
+rm -f ~/.local/share/fcitx5/rime/default.custom.yaml
+```
+
+## 卸載 fcitx5 輸入法程式
+
+```sh
+pkg remove fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt zh-fcitx5-rime
+rm -f ~/.xprofile
+```
