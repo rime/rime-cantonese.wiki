@@ -24,11 +24,9 @@ export XMODIFIERS=@im=fcitx
 
 ```sh
 mkdir -p ~/.local/share/fcitx5/rime/opencc
-
 git clone https://github.com/rime/rime-cantonese.git ~/.rime-cantonese
 ln -s ~/.rime-cantonese/*.yaml ~/.local/share/fcitx5/rime
 ln -s ~/.rime-cantonese/opencc/* ~/.local/share/fcitx5/rime/opencc
-
 git clone https://github.com/CanCLID/rime-loengfan.git ~/.rime-loengfan
 ln -s ~/.rime-loengfan/*.yaml ~/.local/share/fcitx5/rime
 ```
@@ -61,16 +59,14 @@ git -C ~/.rime-loengfan pull
 ```sh
 rm -rf ~/.rime-cantonese
 rm -rf ~/.rime-loengfan
-
 find -L ~/.local/share/fcitx5/rime -maxdepth 1 -type l -exec rm -- {} +
 find -L ~/.local/share/fcitx5/rime/opencc -maxdepth 1 -type l -exec rm -- {} +
-
 rm -f ~/.local/share/fcitx5/rime/default.custom.yaml
 ```
 
 ## 卸載 fcitx5 輸入法程式
 
 ```sh
-pkg remove fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt zh-fcitx5-rime
+pkg remove fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt zh-fcitx5-rime zh-rime-essay
 rm -f ~/.xprofile
 ```
