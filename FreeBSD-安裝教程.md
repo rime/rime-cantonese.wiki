@@ -6,6 +6,12 @@
 pkg install fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt zh-fcitx5-rime zh-rime-essay
 ```
 
+安裝時會提示執行以下命令：
+
+```sh
+cp /usr/local/share/applications/org.fcitx.Fcitx5.desktop ~/.config/autostart/
+```
+
 新建 `~/.xprofile`：
 
 ```sh
@@ -14,7 +20,7 @@ export QT_IM_MODULE=fcitx
 export XMODIFIERS=@im=fcitx
 ```
 
-重新啓動系統後，開啓 fcitx5 設定，添加 rime。
+重新啓動系統後，在輸入法圖標上點按右鍵，開啓 Fcitx5 配置，然後添加 rime。
 
 ## 安裝 rime-cantonese 方案
 
