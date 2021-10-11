@@ -1,6 +1,6 @@
 # 安裝方法
 
-## 安裝輸入法程式
+## 安裝 fcitx5 輸入法程式
 
 詳見 [Fcitx5 - ArchWiki](https://wiki.archlinux.org/index.php/Fcitx5)
 
@@ -20,6 +20,8 @@ XMODIFIERS    DEFAULT=\@im=fcitx5
 然後重新登入。
 
 （你可能需要手動啓動 fcitx5 程式）
+
+開啓 fcitx5 設定，啓用 rime。
 
 ## 安裝 [rime-cantonese](https://www.archlinux.org/packages/community/x86_64/rime-cantonese/) 方案
 
