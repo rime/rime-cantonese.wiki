@@ -3,7 +3,7 @@
 ## 安裝 fcitx5 輸入法程式
 
 ```sh
-pkg install fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt zh-fcitx5-rime
+pkg install fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt zh-fcitx5-rime zh-rime-essay
 ```
 
 新建 `~/.xprofile`：
