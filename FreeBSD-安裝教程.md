@@ -16,6 +16,8 @@ export XMODIFIERS=@im=fcitx
 
 然後重新啓動系統。
 
+開啓 fcitx5 設定，啓用 rime。
+
 ## 安裝 rime-cantonese 方案
 
 由於 pkg 內未必係最新版本，建議手動安裝。
@@ -44,3 +46,5 @@ patch:
 ```sh
 git -C ~/.rime-cantonese pull
 ```
+
+然後重新部署。
