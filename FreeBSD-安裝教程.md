@@ -23,10 +23,14 @@ export XMODIFIERS=@im=fcitx
 由於 pkg 內未必係最新版本，建議手動安裝。
 
 ```sh
-git clone https://github.com/rime/rime-cantonese.git ~/.rime-cantonese
 mkdir -p ~/.local/share/fcitx5/rime/opencc
+
+git clone https://github.com/rime/rime-cantonese.git ~/.rime-cantonese
 ln -s ~/.rime-cantonese/*.yaml ~/.local/share/fcitx5/rime
 ln -s ~/.rime-cantonese/opencc/* ~/.local/share/fcitx5/rime/opencc
+
+git clone https://github.com/CanCLID/rime-loengfan.git ~/.rime-loengfan
+ln -s ~/.rime-loengfan/*.yaml ~/.local/share/fcitx5/rime
 ```
 
 新建 `~/.local/share/fcitx5/rime/default.custom.yaml`：
@@ -45,6 +49,7 @@ patch:
 
 ```sh
 git -C ~/.rime-cantonese pull
+git -C ~/.rime-loengfan pull
 ```
 
 然後重新部署。
@@ -55,8 +60,11 @@ git -C ~/.rime-cantonese pull
 
 ```sh
 rm -rf ~/.rime-cantonese
+rm -rf ~/.rime-loengfan
+
 find -L ~/.local/share/fcitx5/rime -maxdepth 1 -type l -exec rm -- {} +
 find -L ~/.local/share/fcitx5/rime/opencc -maxdepth 1 -type l -exec rm -- {} +
+
 rm -f ~/.local/share/fcitx5/rime/default.custom.yaml
 ```
 
