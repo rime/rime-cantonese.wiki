@@ -41,7 +41,7 @@ patch:
 
 可以使用 [hosxy/Fcitx5-Material-Color](https://github.com/hosxy/Fcitx5-Material-Color) 等主題。
 
-## 更新方法
+# 更新方法
 
 ```sh
 git -C ~/.rime-cantonese pull
