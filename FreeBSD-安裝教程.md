@@ -20,11 +20,11 @@ export QT_IM_MODULE=fcitx
 export XMODIFIERS=@im=fcitx
 ```
 
-重新啓動系統後，在輸入法圖標上點按右鍵，開啓 Fcitx5 配置，然後添加 rime。
+重啓系統後，在輸入法圖標上點按右鍵，開啓 Fcitx5 配置，然後添加 rime。
 
 ## 安裝 rime-cantonese 方案
 
-由於 pkg 內未必係最新版本，建議手動安裝。
+由於 pkg 內未必為最新版本，建議手動安裝。
 
 ```sh
 mkdir -p ~/.local/share/fcitx5/rime/opencc
