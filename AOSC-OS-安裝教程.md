@@ -10,4 +10,4 @@ sudo apt install fcitx5-base rime-cantonese imchooser
 imchooser fcitx5
 ```
 
-再開啓 Fcitx5，就用到 rime-cantonese 喇。
+重新登錄，再開啓 Fcitx5，就用到 rime-cantonese 喇。
