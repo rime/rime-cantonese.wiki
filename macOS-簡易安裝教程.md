@@ -57,8 +57,8 @@
 
 2. 撳 `Shift` 鍵來回切換中文同英文模式：
    > Press the `Shift` button to switch between Chinese or English input mode.
-   <img src="https://user-images.githubusercontent.com/8191296/138793652-08e9a40b-b5b3-4d79-8acc-2cde97952f8d.png" height=432>
-   <img src="https://user-images.githubusercontent.com/8191296/138793640-1eb347b7-9bea-4a24-b621-e4eb0378d2f4.png" height=432>
+   <img src="https://user-images.githubusercontent.com/8191296/138793652-08e9a40b-b5b3-4d79-8acc-2cde97952f8d.png" height=288>
+   <img src="https://user-images.githubusercontent.com/8191296/138793640-1eb347b7-9bea-4a24-b621-e4eb0378d2f4.png" height=288>
    
    喺中文模式下，撳 <kbd>Enter</kbd> 可以將原先輸入嘅英文字符直接輸出。
    > Press <kbd>Enter</kbd> to skip character compositing and directly output the characters as they were typed.
