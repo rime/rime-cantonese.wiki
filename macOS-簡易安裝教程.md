@@ -55,6 +55,9 @@
    > Make sure that you have selected "Squirrel" to use Rime Cantonese.
    <img src="https://user-images.githubusercontent.com/8191296/138796448-7031c2b3-e445-4f8c-844d-c6f28fb1fcb8.png" height=25>
 
+   macOS 預設可以撳 <kbd>control</kbd> + <kbd>space</kbd> 切換輸入方案。
+   > By default, you can change your input method by pressing <kbd>control</kbd> + <kbd>space</kbd>.
+
 2. 撳 `Shift` 鍵來回切換中文同英文模式：
    > Press the `Shift` button to switch between Chinese or English input mode.
    <img src="https://user-images.githubusercontent.com/8191296/138793652-08e9a40b-b5b3-4d79-8acc-2cde97952f8d.png" height=288>
@@ -63,5 +66,5 @@
    喺中文模式下，撳 <kbd>Enter</kbd> 可以將原先輸入嘅英文字符直接輸出。
    > Press <kbd>Enter</kbd> to skip character compositing and directly output the characters as they were typed.
 
-3. 撳 <kbd>control</kbd> + <kbd>`</kbd> （鍵盤上排第一粒掣，喺個<kbd>1</kbd>字隔籬嗰粒）可以切換其他輸入方案，例如倉頡同速成。
-   > Press <kbd>control</kbd> + <kbd>`</kbd> (the first button on the first row of the main area of the keyboard, next to the <kbd>1</kbd> button) to swap to alternative input modes such as Cangjie and Sucheng.
+3. 撳 <kbd>control</kbd> + <kbd>`</kbd> （鍵盤上排第一粒掣，喺個<kbd>1</kbd>字隔籬嗰粒）可以切換 Rime 內置嘅其他輸入方案，例如倉頡同速成。
+   > Press <kbd>control</kbd> + <kbd>`</kbd> (the first button on the first row of the main area of the keyboard, next to the <kbd>1</kbd> button) to swap to alternative pre-packaged input modes such as Cangjie and Sucheng.
