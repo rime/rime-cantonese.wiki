@@ -1,4 +1,4 @@
-## 須知 Caution
+## 安裝須知 Caution
 以下教程適合全新安裝「Rime 粵語拼音方案」嘅使用者。
 
 > This tutorial only applies to fresh installations.
@@ -49,7 +49,7 @@
    > After installation you need to log out then log in again for the software to be activated.
    <img src="https://user-images.githubusercontent.com/8191296/138792634-2506e86a-20a7-41a9-a45e-a598a3bf8ed2.png" height=556>
 
-# 使用誰知 Usage Notes
+# 使用須知 Usage Notes
 
 1. 確認喺右上方揀咗「鼠鬚管」後即可使用。
    > Make sure that you have selected "Squirrel" to use Rime Cantonese.
