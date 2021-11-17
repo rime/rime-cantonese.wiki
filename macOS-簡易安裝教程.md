@@ -49,6 +49,9 @@
    > After installation you need to log out then log in again for the software to be activated.
    <img src="https://user-images.githubusercontent.com/8191296/138792634-2506e86a-20a7-41a9-a45e-a598a3bf8ed2.png" height=556>
 
+9. 如果你用緊 macOS Monterey，你需要撳「系統偏好設定⋯」>「鍵盤」>「輸入方式」>「+」>「簡體中文」>「鼠鬚管」>「加入」。
+   > If you are using macOS Monterey, you need to go to "System Preferences" > "Keyboard" > "Input Sources" > "+" > "Chinese, Simplified" > "Squirrel" > "Add".
+
 # 使用須知 Usage Notes
 
 1. 確認喺右上方揀咗「鼠鬚管」後即可使用。
