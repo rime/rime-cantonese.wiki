@@ -22,8 +22,8 @@ Install the Rime Weasel frontend software from <https://rime.im/>.
 
 ![](https://i.imgur.com/euxhECV.png)
 
-* 然後喺彈出嚟個版面，輸入 `cantonese`，拍enter。跟住分別輸入`emoji`同埋`sgalal/rime-opencc-32bit-latest`嚟安裝Emoji套件同埋最新版嘅繁簡轉換套件。  
-  Enter `cantonese` in the console popup window. Repeat this step with `emoji` and `sgalal/rime-opencc-32bit-latest` to install the emoji packages and the latest Traditional Chinese Converter
+* 然後喺彈出嚟個版面，輸入 `cantonese`，拍enter。跟住分別輸入 `emoji` 嚟安裝 Emoji 套件。  
+  Enter `cantonese` in the console popup window. Repeat this step with `emoji` to install the emoji packages
 
 ![](https://i.imgur.com/1XqayY8.png)
 
