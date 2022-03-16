@@ -34,7 +34,7 @@ Install the Rime Weasel frontend software from <https://rime.im/>.
 
 ![](https://i.imgur.com/yZK5hC9.jpg)
 
-* 跟住揀自己中意嘅皮膚，再撳【中】嚟完成設定  
+* 跟住揀啱自己心水嘅佈景主題，再撳【中】嚟完成設定  
   Select your favourite theme, and then click【中】to complete the setup.
 
 ![](https://i.imgur.com/5NmGbG3.png)
