@@ -8,7 +8,7 @@
 sudo pacman -S fcitx5 fcitx5-qt fcitx5-gtk fcitx5-rime kcm-fcitx5
 ```
 
-新建 `~/.pam_environment`:
+編輯 `/etc/environment`，加入:
 
 ```sh
 INPUT_METHOD  DEFAULT=fcitx5
