@@ -45,7 +45,7 @@ patch:
 
 然後重新部署。
 
-可以使用 [hosxy/Fcitx5-Material-Color](https://github.com/hosxy/Fcitx5-Material-Color) 等主題。
+可以使用 [hosxy/Fcitx5-Material-Color](https://github.com/hosxy/Fcitx5-Material-Color) 等佈景主題。
 
 # 更新方法
 
