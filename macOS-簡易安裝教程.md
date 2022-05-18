@@ -58,8 +58,8 @@
    > Make sure that you have selected "Squirrel" to use Rime Cantonese.
    <img src="https://user-images.githubusercontent.com/8191296/138796448-7031c2b3-e445-4f8c-844d-c6f28fb1fcb8.png" height=25>
 
-   macOS 預設可以撳 <kbd>control</kbd> + <kbd>space</kbd> 切換輸入方案。
-   > By default, you can change your input method by pressing <kbd>control</kbd> + <kbd>space</kbd>.
+   macOS 預設可以撳 <kbd>control</kbd> + <kbd>space</kbd> 切換輸入方案。如果你用緊 Macbook Pro (M1)，撳左下角個地球掣（<kbd>🌐</kbd>）就得。
+   > By default, you can change your input method by pressing <kbd>control</kbd> + <kbd>space</kbd>. If you are using Macbook Pro (M1), press the Globe icon (<kbd>🌐</kbd>) instead.
 
 2. 撳 `Shift` 鍵來回切換中文同英文模式：
    > Press the `Shift` button to switch between Chinese or English input mode.
