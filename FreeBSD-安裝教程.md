@@ -30,9 +30,12 @@ export XMODIFIERS=@im=fcitx
 mkdir -p ~/.local/share/fcitx5/rime/opencc
 git clone https://github.com/rime/rime-cantonese.git ~/.rime-cantonese
 ln -s ~/.rime-cantonese/*.yaml ~/.local/share/fcitx5/rime
+ln -s ~/.rime-cantonese/*.txt ~/.local/share/fcitx5/rime
 ln -s ~/.rime-cantonese/opencc/* ~/.local/share/fcitx5/rime/opencc
 git clone https://github.com/CanCLID/rime-loengfan.git ~/.rime-loengfan
 ln -s ~/.rime-loengfan/*.yaml ~/.local/share/fcitx5/rime
+git clone https://github.com/rime/rime-stroke.git ~/.rime-stroke
+ln -s ~/.rime-stroke/*.yaml ~/.local/share/fcitx5/rime
 ```
 
 新建 `~/.local/share/fcitx5/rime/default.custom.yaml`：
@@ -63,6 +66,7 @@ git -C ~/.rime-loengfan pull
 ```sh
 rm -rf ~/.rime-cantonese
 rm -rf ~/.rime-loengfan
+rm -rf ~/.rime-stroke
 find -L ~/.local/share/fcitx5/rime -maxdepth 1 -type l -exec rm -- {} +
 find -L ~/.local/share/fcitx5/rime/opencc -maxdepth 1 -type l -exec rm -- {} +
 rm -f ~/.local/share/fcitx5/rime/default.custom.yaml
