@@ -5,7 +5,7 @@
 詳見 [Fcitx5 - ArchWiki](https://wiki.archlinux.org/index.php/Fcitx5)
 
 ```sh
-sudo pacman -S fcitx5 fcitx5-qt fcitx5-gtk fcitx5-rime kcm-fcitx5
+sudo pacman -S fcitx5 fcitx5-qt fcitx5-gtk fcitx5-rime fcitx5-configtool
 ```
 
 編輯 `/etc/environment`，加入：
