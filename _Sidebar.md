@@ -1,7 +1,7 @@
 ## 安裝教程
 
 ### 新手安裝教程 (For beginners)
-- [所有平台（除iOS外） (All platforms except iOS; English translation in progress)](https://github.com/rime/rime-cantonese/wiki/新手安裝教程/)
+- [所有平台（除iOS外） All platforms except iOS; English translation in progress](https://github.com/rime/rime-cantonese/wiki/新手安裝教程/)
 - [iOS](https://github.com/rime/rime-cantonese/wiki/iOS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 
 ### 進階安裝教程 (For geeks)
