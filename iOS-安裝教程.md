@@ -1,3 +1,9 @@
+> [!CAUTION]
+> 本教程已經過時，請安裝以下任何一個 app，即裝即用粵拼輸入法：
+> - https://apps.apple.com/app/cantoboard/id1556817074
+> - https://apps.apple.com/app/jyutping-cantonese-keyboard/id1509367629
+> - https://apps.apple.com/app/typeduck/id6451192641
+
 ### 1\. 去 App Store 下載 iRime
 
 ![](https://i.imgur.com/X1aalv6.jpg)
