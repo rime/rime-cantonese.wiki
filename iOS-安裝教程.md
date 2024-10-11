@@ -1,9 +1,17 @@
-> [!CAUTION]
-> 本教程已經過時，請安裝以下任何一個 app，即裝即用粵拼輸入法：
-> - https://apps.apple.com/app/cantoboard/id1556817074
-> - https://apps.apple.com/app/jyutping-cantonese-keyboard/id1509367629
-> - https://apps.apple.com/app/typeduck/id6451192641
+> [!Note]
+> 直接安裝以下任意一個 app，即裝即用粵拼輸入法：
+> - [Cantoboard](https://apps.apple.com/app/cantoboard/id1556817074)
+> - [粵拼](https://apps.apple.com/app/jyutping-cantonese-keyboard/id1509367629)
+> - [TypeDuck 打得輸入法](https://apps.apple.com/app/typeduck/id6451192641)
 
+如果遇到安裝問題，歡迎加入以下用户群組尋求幫助：
+
+- [Cantoboard Telegram 組](https://t.me/cantoboard)
+- [粵拼 Telegram 組](https://t.me/jyutping)
+
+
+<details>
+<summary>iRime 安裝方法（已過時）</summary>
 ### 1\. 去 App Store 下載 iRime
 
 ![](https://i.imgur.com/X1aalv6.jpg)
@@ -57,3 +65,5 @@ patch:
 ![](https://i.imgur.com/uzxdpbi.jpg)
 
 參考：<https://drive.google.com/drive/folders/17OvJAkmvR_5oRQzZo_RrDx7t4Xg-hidd>
+
+</details>
