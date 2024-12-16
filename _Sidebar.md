@@ -11,6 +11,7 @@
 - [macOS](https://github.com/rime/rime-cantonese/wiki/macOS-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [Arch Linux](https://github.com/rime/rime-cantonese/wiki/Arch-Linux-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [AOSC OS](https://github.com/rime/rime-cantonese/wiki/AOSC-OS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
+- [Gentoo Linux](https://github.com/rime/rime-cantonese/wiki/Gentoo-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [Ubuntu Pop!_OS](https://github.com/rime/rime-cantonese/wiki/Ubuntu-Pop!_OS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [FreeBSD](https://github.com/rime/rime-cantonese/wiki/FreeBSD-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 
