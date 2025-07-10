@@ -14,6 +14,7 @@
 - [Gentoo Linux](https://github.com/rime/rime-cantonese/wiki/Gentoo-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [Ubuntu Pop!_OS](https://github.com/rime/rime-cantonese/wiki/Ubuntu-Pop!_OS-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 - [FreeBSD](https://github.com/rime/rime-cantonese/wiki/FreeBSD-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
+- [Fedora](https://github.com/rime/rime-cantonese/wiki/Fedora-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B)
 
 ## 更新碼表教程 (Installing updates)
 - [Windows (See steps 2 and 3)](https://github.com/rime/rime-cantonese/wiki/Windows-%E9%80%B2%E9%9A%8E%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B-(%E8%A6%96%E8%A6%BA%E7%95%8C%E9%9D%A2))
