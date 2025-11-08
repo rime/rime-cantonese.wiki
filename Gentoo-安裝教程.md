@@ -1,3 +1,9 @@
+> [!NOTE]
+>
+> 本頁面內容已移至 [jyutping.net/#faq](https://jyutping.net/#faq)。
+>
+> 通過 package manager 安裝嘅碼表（詞庫）多已過時，請根據以上連結嘅指引安裝同下載最新碼表。
+
 # Gentoo 安裝教程
 
 ## 安裝 Fcitx 或 IBus

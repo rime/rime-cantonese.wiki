@@ -1,6 +1,6 @@
 # Windows
 
-開始 > 小狼毫輸入法 > 卸載小狼毫 (參見 [https://github.com/rime/weasel/issues/229](https://github.com/rime/weasel/issues/229)])
+前往系統設定 →「應用程式」→ 搜尋「小狼毫輸入法」→ 撳右手邊嘅「…」→「解除安裝」。
 
 # macOS
 
